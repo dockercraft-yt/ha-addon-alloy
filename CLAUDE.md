@@ -91,6 +91,7 @@ Realistischer Test auf Home Assistant: `alloy/` per Samba- oder SSH-App nach `/l
 ## Stand
 
 - **0.2.0 veröffentlicht (2026-11-19)** über PR #3; Images auf GHCR und Release `v0.2.0` erstellt. `main` und `Development` waren danach identisch.
+- **0.2.1 veröffentlicht (2026-12-11)** über PR #4: nur Alloy v1.22.0 → v1.22.1 (Bugfix-Release). Muster für reine Alloy-Patch-Updates: Tag in `Dockerfile`, Patch-Version in `config.yaml`, schlichter CHANGELOG-Abschnitt.
 - Vorgestellt im Home-Assistant-Forum (Kategorie „Projects“). Der Entwurf liegt lokal in `FORUM_POST.md` (per `.gitignore` ausgeschlossen).
 
 ## Offene Punkte
