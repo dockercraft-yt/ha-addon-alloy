@@ -2,6 +2,12 @@
 
 All notable changes to this add-on are documented here.
 
+## 0.2.1
+
+### Changed
+
+- Grafana Alloy v1.22.0 → v1.22.1 (bugfix release). Fixes include releasing the pending buffer after long lines in `loki.source.file` and updated dependencies for security fixes. See the [Alloy v1.22.1 release notes](https://github.com/grafana/alloy/releases/tag/v1.22.1).
+
 ## 0.2.0 – Minor release
 
 This is the first minor release of the app. It brings a much newer Grafana Alloy and lets you keep your Alloy configuration wherever you like on Home Assistant.
