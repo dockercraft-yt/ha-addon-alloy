@@ -1,5 +1,5 @@
 name: Grafana Alloy
-version: "0.2.1"
+version: "0.2.2"
 slug: alloy
 description: Grafana Alloy collector that ships Home Assistant, Supervisor and app logs to Loki
 url: https://grafana.com/docs/alloy/latest/

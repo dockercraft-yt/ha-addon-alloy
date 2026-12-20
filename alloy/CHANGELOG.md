@@ -2,6 +2,12 @@
 
 All notable changes to this app are documented here.
 
+## 0.2.2
+
+### Changed
+
+- Grafana Alloy v1.22.1 → v1.23.0. The default configuration works unchanged. See the [Alloy v1.23.0 release notes](https://github.com/grafana/alloy/releases/tag/v1.23.0).
+
 ## 0.2.1
 
 ### Changed
